@@ -22,6 +22,11 @@ Cette application permet de vérifier le profil des employés et de déterminer 
 - **Backend (Spring Boot)**, dans le dossier du backend :
   - `mvn clean install`
   - `mvn clean package`
+  - Dans application.properties present dans src/main/ressources
+	  sur les champs
+	    *groq.api.key= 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
+	    *groq.api.url= https://api.groq.com/openai/v1/chat/completions
+	    *groq.model= openai/gpt-oss-120b  
 - **Frontend (React)**, dans le dossier du frontend :
   - `npm install`
 
